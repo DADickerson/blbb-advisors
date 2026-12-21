@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<!-- Basic Page Needs
+	================================================== -->
+	<meta charset="utf-8">
+	<title>BLBB Advisors | Home (intro animation version)</title>
+	<meta name="description" content="BLBB Advisors homepage with an intro animation. Wealth management for individuals, families, businesses and nonprofits.">
+
+	<!-- Mobile Specific Metas
+	================================================== -->
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+	<!-- Favicons
+	================================================== -->
+	<link rel="icon" type="image/png" href="images/favicon.png">
+	<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+	<!-- CSS & Scripts
+	================================================== -->
+	<link rel="stylesheet" href="https://use.typekit.net/mkx4qib.css"><!-- Freight Display Pro (Adobe Fonts) -->
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+	<link rel="stylesheet" href="css/uikit.min.css">
+	<link rel="stylesheet" href="css/layout.css?v=5">
+	<link rel="stylesheet" href="css/site.css?v=6">
+
+	<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+	<script>window.jQuery || document.write('<script src="js/jquery.js"><\/script>')</script>
+	<script src="js/slick-lite.js?v=5"></script>
+	<script src="js/uikit.min.js"></script>
+	<script src="js/uikit-icons.min.js"></script>
+	<script src="js/scripts.js"></script>
+	<script src="js/site.js?v=5"></script>
+</head>
+<body>
+
+
+<!-- Header (same on every page - edit the menu here and in the mobile menu below)
+================================================== -->
+<div class="header uk-section">
+	<div class="uk-container">
+		<div class="uk-child-width-auto@s uk-flex-middle" style="padding: 5px;" uk-grid>
+			<!-- Search Icon -->
+			<div class="uk-width-auto icon-logo">
+				<a href="#site-search" uk-toggle aria-label="Search the site"><span uk-icon="icon: search; ratio: 1.5"></span></a>
+			</div>
+			<!-- Logo -->
+			<div class="uk-width-auto">
+				<a href="index.html"><img src="images/blbb-logo.png" class="logo" alt="BLBB Advisors - Financial Guidance Since 1964" /></a>
+			</div>
+			<div class="nav-width">
+				<nav class="uk-navbar-container uk-navbar-transparent uk-visible@m uk-visible-tablet" uk-navbar>
+					<div class="uk-navbar-left">
+						<ul class="uk-navbar-nav uk-text-light" style="padding: 0;">
+							<li class="dropdown">
+								<a href="about.html" class="dropbtn">Who We Are</a>
+								<div class="dropdown-content uk-text-center">
+									<a href="about.html#team">Our Team</a>
+									<a href="about.html#team-advisors">Financial Advisors</a>
+									<a href="about.html#team-planners">Financial Planners</a>
+								</div>
+							</li>
+							<li><a href="our-approach.html">Our Approach</a></li>
+							<li class="dropdown">
+								<a href="services.html" class="dropbtn">Services</a>
+								<div class="dropdown-content uk-text-center">
+									<a href="individuals-families.html">Individuals & Families</a>
+									<a href="businesses-corps.html">Businesses & Corps.</a>
+									<a href="endowments-nonprofits.html">Endowments & Nonprofits</a>
+								</div>
+							</li>
+							<li class="dropdown">
+								<a href="charitable.html" class="dropbtn">Charitable</a>
+								<div class="dropdown-content uk-text-center">
+									<a href="charitable-about.html">About</a>
+									<a href="charitable-news.html">News</a>
+									<a href="charitable-impact.html">Impact</a>
+									<a href="charitable.html#grants">Grants</a>
+								</div>
+							</li>
+							<li><a href="news.html">News</a></li>
+							<li><a href="contact.html">Contact</a></li>
+							<li><a href="log-in.html">Client Portal</a></li>
+						</ul>
+					</div>
+				</nav>
+				<!-- Hamburger Icon for Mobile and Tablet -->
+				<a href="#" class="uk-hidden@m uk-hidden-tablet uk-text-contrast ham-align-right ham-logo" aria-label="Open menu" uk-icon="icon: menu; ratio: 3" uk-toggle="target: #offcanvas-nav-primary"></a>
+			</div>
+		</div>
+	</div>
+</div>
+
+<!-- Mobile menu
+================================================== -->
+<div id="offcanvas-nav-primary" uk-offcanvas="overlay: true; flip: true">
+	<div class="uk-offcanvas-bar">
+		<button class="uk-offcanvas-close" type="button" uk-close aria-label="Close menu"></button>
+		<a href="index.html" class="offcanvas-logo"><img src="images/blbb-logo.png" class="logo" alt="BLBB Advisors" /></a>
+		<ul class="uk-nav uk-nav-default">
+			<li><a href="about.html">Who We Are</a>
+				<ul class="sub-menu">
+					<li><a href="about.html#team">Our Team</a></li>
+					<li><a href="about.html#team-advisors">Financial Advisors</a></li>
+					<li><a href="about.html#team-planners">Financial Planners</a></li>
+				</ul>
+			</li>
+			<li><a href="our-approach.html">Our Approach</a></li>
+			<li><a href="services.html">Services</a>
+				<ul class="sub-menu">
+					<li><a href="individuals-families.html">Individuals & Families</a></li>
+					<li><a href="businesses-corps.html">Businesses & Corps.</a></li>
+					<li><a href="endowments-nonprofits.html">Endowments & Nonprofits</a></li>
+				</ul>
+			</li>
+			<li><a href="charitable.html">Charitable</a>
+				<ul class="sub-menu">
+					<li><a href="charitable-about.html">About</a></li>
+					<li><a href="charitable-news.html">News</a></li>
+					<li><a href="charitable-impact.html">Impact</a></li>
+					<li><a href="charitable.html#grants">Grants</a></li>
+				</ul>
+			</li>
+			<li><a href="news.html">News</a></li>
+			<li><a href="contact.html">Contact</a></li>
+			<li><a href="log-in.html">Client Portal</a></li>
+		</ul>
+	</div>
+</div>
+
+<!-- Site search (searches the page list in js/site.js)
+================================================== -->
+<div id="site-search" class="uk-modal-full site-search" uk-modal>
+	<div class="uk-modal-dialog uk-flex uk-flex-center uk-flex-middle" uk-height-viewport>
+		<button class="uk-modal-close-full" type="button" uk-close aria-label="Close search"></button>
+		<div class="uk-width-3-4@m uk-width-1-1 uk-padding">
+			<form class="site-search-form" role="search" onsubmit="return false;">
+				<label for="site-search-input" class="site-search-label">Search BLBB</label>
+				<input id="site-search-input" class="uk-input" type="search" placeholder="What are you looking for?" autocomplete="off">
+			</form>
+			<ul class="site-search-results"></ul>
+		</div>
+	</div>
+</div>
+
+
+<!-- Hero
+================================================== -->
+<style>
+	.overlay-image {
+		position: absolute;
+		top: 0;
+		left: 0;
+		width: 100%;
+		height: 100%;
+		background: url('images/blbb-overlay.png') center center no-repeat;
+		background-size: cover;
+		animation: fadeOut 6s ease-in-out forwards;
+		z-index: 9999;
+	}
+	
+	@keyframes fadeOut {
+		0% {
+			opacity: 1;
+		}
+		100% {
+			opacity: 0;
+		}
+	}
+</style>
+
+<div class="uk-position-relative page-hero" uk-slideshow="min-height:600; ratio:1200:600">
+	<ul id="top" class="uk-slideshow-items">
+		<li>
+			<img id="main-image" src="images/hero-home.jpg" alt="" uk-cover>
+			<div class="uk-position-cover" style="background: linear-gradient(to right, rgba(16, 58, 142, 0.75), transparent);"></div>
+			<div class="overlay-image"></div>
+			
+			<div class="uk-container">
+				<div class="hero-text uk-position-center-left uk-width-2-5@m uk-padding" style="position: relative; z-index: 2;">
+					<p class="uk-text-lead uk-text-light sup-text uk-text-uppercase">financial advisor Philadelphia</p>
+					<h1 class="uk-text-light">Your Success is Meant to be Enjoyed</h1>
+					<p class="uk-text-lead@m uk-text-light">As financial advisors, we know you’ve worked hard to get where you are. That’s why we work hard to get you where you want to go.</p>
+					
+					<div class="button-wrapper uk-flex uk-flex-middle">
+						<a href="contact.html" class="custom-button uk-text-uppercase">Schedule Today</a>
+						<img src="images/plus-single.png" alt="Icon" class="button-icon" style="margin-right: 10px;">
+						<img src="images/plus-single.png" alt="Icon" class="button-icon" style="margin-right: 10px;">
+						<img src="images/plus-single.png" alt="Icon" class="button-icon" style="margin-right: 10px;">
+					</div>
+				</div>
+			</div>
+		</li>
+	</ul>
+</div>
+
+<script>
+	const overlayImage = document.querySelector('.overlay-image');
+	const mainImage = document.getElementById('main-image');
+
+	// Disable the image after 10 seconds
+	setTimeout(function() {
+		overlayImage.style.opacity = '0';
+		overlayImage.style.pointerEvents = 'none';
+		mainImage.style.zIndex = '-9999';
+	}, 5000);
+</script>
+
+
+
+<!-- Split Image 
+================================================== -->
+<div class="uk-section uk-section-muted uk-flex uk-flex-middle" uk-grid>
+	<div class="uk-width-1-1 uk-width-1-2@s" style="position: relative;">
+		<img src="images/home-img1.jpg" alt="" class="uk-width-1-1@m split-height">
+		<img src="images/home-inside1.png" alt="inner image" class="uk-position-center inner-image">
+	</div>
+	<div class="uk-width-1-1 uk-width-expand@s uk-padding-large uk-align-center-left split-margin-remove-top">
+		<h2 class="">Financial Planning and Wealth Management Since 1964</h2>
+		<p class="text-msrgin-top">When you choose BLBB, you’re working with a close-knit, family-oriented firm with a 60-year track record of protecting and growing our client’s wealth. That’s generations of BLBB advisors faithfully serving generations of families. Aside from being stewards focused on your financial goals, we’re nonprofits board members, arborists and Eagles fans (Go Birds!).</p>
+		
+		<div class="button-wrapper uk-flex uk-flex-wrap uk-flex-middle">
+			<a href="contact.html" class="custom-button-2 uk-text-uppercase uk-margin-small-right uk-margin-small-bottom">Schedule Today</a>
+			<img src="images/plus-single-secondary.png" alt="Icon" class="button-icon-2" style="margin-right: 10px;">
+			<img src="images/plus-single-secondary.png" alt="Icon" class="button-icon-2" style="margin-right: 10px;">
+			<img src="images/plus-single-secondary.png" alt="Icon" class="button-icon-2" style="margin-right: 10px;">
+		</div>
+	</div>
+</div>
+
+
+<!-- Section
+================================================== -->
+<div class="uk-section uk-section-large" style="background-image: url('images/home-section.jpg'); background-size: cover; background-position: center; position: relative;">
+	<div class="uk-position-cover" style="background: linear-gradient(to left, rgba(16, 58, 142, 0.451), transparent); z-index: 1;"></div>
+	<div class="uk-position-cover uk-hidden@m" style="background: linear-gradient(to left, rgba(16, 58, 142, 0.451), transparent); z-index: 1;"></div>
+	<div class="uk-container uk-text-light" style="position: relative; z-index: 2;">
+		<div class="uk-grid" uk-grid>
+			<div class="uk-width-1-2@m">
+				<h2 class="title-width" style="color:#fff;">Outstanding Wealth Management Services that Stand Apart</h2>
+			</div>
+			<div class="uk-width-expand@m">
+				<p>Whether it’s for your <b>family</b>, your <b>business</b>, or a <b>nonprofit</b> organization, BLBB has a wide range of expert financial advisory services to address your needs. Providing peace of mind means surpassing expectations. And we do it every day.</p>
+				<div class="uk-margin-top">
+					<a href="our-approach.html" class="custom-button">OUR APPROACH</a>
+					<a href="services.html" class="custom-button">OUR SERVICES</a>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+
+<!-- Testimonials
+     Replace the TODO: quotes with real client testimonials (check your compliance rules first).
+================================================== -->
+<div class="testimonial-section uk-section-default">
+	<div class="uk-grid-collapse" uk-grid>
+		<div class="uk-width-expand@m">
+			<div class="testimonial-inner" uk-slider="autoplay: true; autoplay-interval: 6000">
+				<p class="sup-text testimonial-eyebrow">Our Clients&rsquo; Experience in their Own Words</p>
+				<img src="images/quote-mark.png" alt="" class="testimonial-mark">
+				<div class="uk-slider-container">
+					<ul class="uk-slider-items uk-child-width-1-1">
+						<li>
+							<blockquote class="testimonial-quote">
+								<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut.</p>
+								<footer>Client Name, Business, Client Since 1985</footer>
+							</blockquote>
+						</li>
+						<li>
+							<blockquote class="testimonial-quote">
+								<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et.</p>
+								<footer>Client Name, Client Since 1998</footer>
+							</blockquote>
+						</li>
+						<li>
+							<blockquote class="testimonial-quote">
+								<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut.</p>
+								<footer>Client Name, Organization, Client Since 2005</footer>
+							</blockquote>
+						</li>
+					</ul>
+				</div>
+				<div class="testimonial-nav">
+					<a href="#" class="testimonial-arrow" uk-slidenav-previous uk-slider-item="previous" aria-label="Previous testimonial"></a>
+					<ul class="uk-slider-nav uk-dotnav"></ul>
+					<a href="#" class="testimonial-arrow" uk-slidenav-next uk-slider-item="next" aria-label="Next testimonial"></a>
+				</div>
+			</div>
+		</div>
+		<div class="uk-width-1-3@m testimonial-image" style="background-image:url('images/news-img.png');" role="img" aria-label="Philadelphia skyline"></div>
+	</div>
+</div>
+
+
+<!-- Schedule
+================================================== -->
+<div class="uk-section uk-section-large uk-section-primary uk-text-contrast uk-text-center" style="background-color:#103a8e;">
+	<div class="uk-container-alt lets-talk">
+
+		<h2>Schedule a Meeting</h2>
+		<p>Start a conversation and find out how BLBB can help you. </p>
+		
+		<a href="contact.html" class="button">LET'S TALK</a>
+	</div>
+</div>
+
+<!-- Articles 
+================================================== -->
+<style>
+	.slick-prev, .slick-next {
+		font-size: 24px;
+		line-height: 1;
+		opacity: 0.75;
+		color: black; /* Arrow color */
+		position: absolute;
+		top: 50%;
+		transform: translate(0, -50%);
+		cursor: pointer;
+		background-color: rgba(255, 255, 255, 0);
+		border: 2px solid rgb(255, 255, 255); /* White border */
+		width: 50px;
+		height: 50px;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		z-index: 1;
+	}
+	.slick-prev:before, .slick-next:before {
+		font-family: 'Font Awesome 5 Free'; 
+		font-weight: 900; 
+		font-size: 24px;
+		line-height: 1;
+		color: rgb(255, 255, 255); /* Arrow color */
+	}
+	.slick-prev:before {
+		content: '\f053'; /* FontAwesome left arrow icon */
+	}
+	.slick-next:before {
+		content: '\f054'; /* FontAwesome right arrow icon */
+	}
+	.slick-prev {
+		left: 2%;
+	}
+	.slick-next {
+		right: 2%;
+	}
+</style>
+
+
+
+<div class="uk-section-primary uk-text-center uk-text-contrast uk-padding uk-padding-remove-horizontal" style="background-color:#103a8e; ">
+	<div>
+		<h2 class="uk-margin-bottom padding-top">Read the Latest from BLBB Charitable</h2>
+		<div class="uk-container-expand story-grid-wrap">
+		<div class="story-grid uk-grid-collapse uk-child-width-1-2 uk-child-width-1-4@m" uk-grid>
+		<div>
+			<a href="charitable-news.html" class="story-card">
+				<img src="images/blbb-charitable1.jpg" alt="">
+				<div class="overlay-home"><div class="overlay-home-text uk-text-left"><h3>Summer Interns in the Community</h3></div></div>
+			</a>
+		</div>
+		<div>
+			<a href="charitable-news.html" class="story-card">
+				<img src="images/blbb-charitable2.jpg" alt="">
+				<div class="overlay-home"><div class="overlay-home-text uk-text-left"><h3>The Strength of Nonprofit Partnerships</h3></div></div>
+			</a>
+		</div>
+		<div>
+			<a href="charitable-news.html" class="story-card">
+				<img src="images/blbb-charitable3.jpg" alt="">
+				<div class="overlay-home"><div class="overlay-home-text uk-text-left"><h3>Nonprofits Through Multi-Year Funding</h3></div></div>
+			</a>
+		</div>
+		<div>
+			<a href="charitable-news.html" class="story-card">
+				<img src="images/blbb-charitable4.jpg" alt="">
+				<div class="overlay-home"><div class="overlay-home-text uk-text-left"><h3>Financial Counseling to Montgomery County Families</h3></div></div>
+			</a>
+		</div>
+		</div>
+	</div>
+		<a href="charitable-news.html" class="button">READ MORE</a>
+	</div>
+</div>
+
+<!-- Footer (same on every page)
+================================================== -->
+<div class="site-footer uk-section uk-section-large">
+	<div class="uk-container">
+		<div class="uk-grid-large" uk-grid>
+			<div class="uk-width-1-4@m uk-text-center uk-text-left@m footer-brand">
+				<a href="index.html"><img src="images/blbb-footer.png" class="footer-logo" alt="BLBB Advisors - Financial Guidance Since 1964" /></a>
+				<p class="footer-contact">
+					103 Montgomery Ave,<br>Montgomeryville, PA 18936<br>
+					<a href="tel:2156349100">215-634-9100</a><br>
+					<a href="mailto:email@blbb.com">email@blbb.com</a>
+				</p>
+				<!-- TODO: put the real LinkedIn page address here -->
+				<a href="#" class="footer-social" aria-label="BLBB Advisors on LinkedIn"><img src="images/linkedin-footer.png" alt="LinkedIn" /></a>
+			</div>
+			<div class="uk-width-expand@m">
+				<div class="uk-child-width-1-2 uk-child-width-1-4@m uk-grid-medium footer-columns" uk-grid>
+					<div>
+						<div class="footer-heading">Who We Are</div>
+						<ul>
+							<li><a href="about.html">About BLBB</a></li>
+							<li><a href="about.html#team">Our Team</a></li>
+							<li><a href="our-approach.html">Our Approach</a></li>
+							<li><a href="about.html#careers">Careers</a></li>
+						</ul>
+					</div>
+					<div>
+						<div class="footer-heading">Services</div>
+						<ul>
+							<li><a href="services.html">All Services</a></li>
+							<li><a href="individuals-families.html">Individuals &amp; Families</a></li>
+							<li><a href="businesses-corps.html">Businesses &amp; Corps.</a></li>
+							<li><a href="endowments-nonprofits.html">Endowments &amp; Nonprofits</a></li>
+						</ul>
+					</div>
+					<div>
+						<div class="footer-heading">Charitable</div>
+						<ul>
+							<li><a href="charitable.html">BLBB Charitable</a></li>
+							<li><a href="charitable-about.html">About</a></li>
+							<li><a href="charitable-impact.html">Impact</a></li>
+							<li><a href="charitable.html#grants">Grants</a></li>
+						</ul>
+					</div>
+					<div>
+						<div class="footer-heading">Resources</div>
+						<ul>
+							<li><a href="news.html">News</a></li>
+							<li><a href="money-notes.html">Money Notes</a></li>
+							<li><a href="log-in.html">Client Portal</a></li>
+							<li><a href="contact.html">Contact Us</a></li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="footer-bottom">
+			<p>&copy; <span data-current-year>2026</span> BLBB Advisors. All rights reserved.</p>
+			<p class="footer-disclosure">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+		</div>
+	</div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,11 @@
+/*
+Theme Name: BLBB Advisors
+Author: Darius Dickerson
+Description: Custom theme for BLBB Advisors and BLBB Charitable, built from the approved static site. Pages are built from Advanced Custom Fields PRO sections; team members and news are WordPress content. Requires ACF PRO. Run Tools > BLBB Setup after activating.
+Version: 1.0.0
+Requires at least: 6.4
+Requires PHP: 7.4
+Text Domain: blbb
+*/
+
+/* Styles live in assets/css (uikit.min.css, layout.css, site.css, sections.css). */

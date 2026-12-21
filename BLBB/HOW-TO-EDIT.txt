@@ -1,0 +1,81 @@
+BLBB ADVISORS - HOW TO EDIT THIS SITE
+=====================================
+Every page is a plain .html file in this folder. Open one in any text editor
+(VS Code, Notepad++, etc.), change the words, save, and refresh the browser.
+
+PAGES
+-----
+index.html                  Home
+about.html                  Who We Are (hero rotates through 3 photos/quotes; team; careers)
+our-approach.html           Our Approach
+services.html               Services overview
+individuals-families.html   Services: Individuals & Families
+businesses-corps.html       Services: Businesses & Corporations
+endowments-nonprofits.html  Services: Endowments & Nonprofits
+charitable.html             BLBB Charitable (mission, grants, partners)
+charitable-about.html       Charitable: About / team
+charitable-impact.html      Charitable: Impact / annual reports
+charitable-news.html        Charitable: News list
+news.html                   News list
+news-story.html             Single news article (template)
+money-notes.html            Money Notes newsletter (template)
+contact.html                Contact form + office location
+log-in.html                 Client Portal
+
+Alternate versions (not linked from the menu - kept for reference):
+index-overlay.html          Home page with the logo intro animation
+about-2.html / about-3.html Who We Are starting on the 2nd / 3rd hero photo
+                            (all three photos now rotate on about.html)
+
+FINDING THINGS
+--------------
+- Search the files for  Lorem ipsum  - that marks every spot that still needs
+  real content (text, links, PDFs, testimonials, team members).
+- Each section starts with a comment like  <!-- Testimonials  -  read those to find your way.
+
+HEADER, MENU & FOOTER
+---------------------
+- They are copied into every page. If you change a menu item, change it in every
+  .html file (use "Find in files / Replace in files" in your editor).
+- The mobile menu is right below the header (id="offcanvas-nav-primary").
+- The search box (magnifying glass) searches the page list at the top of js/site.js -
+  add a line there when you add a page.
+- Footer: LinkedIn link (href="#") and the disclosure line are placeholders.
+
+CAROUSELS
+---------
+- Photo carousels (team, partners, "Read the Latest from BLBB Charitable") use
+  js/slick-lite.js - a small local copy, so nothing has to load from another site.
+  To add a slide, copy one slide <div> ... </div> inside the  class="slider"  or
+  class="slicker"  block and change the photo/text.
+- The home testimonials and the About hero use UIkit (uk-slider / uk-slideshow):
+  copy an <li> ... </li> to add a slide.
+
+NEWS LISTS (news.html, charitable-news.html)
+--------------------------------------------
+Each article is one  <li class="news-row" ...>  - change the text, the link (href),
+the photo shown beside the list (data-image) and the category (data-category,
+which must match one of the filter buttons above the list).
+
+FORMS
+-----
+- contact.html: put your form service address (Formspree, Netlify Forms, etc.) in
+  action="" on <form id="contact-form">. Until then the form only shows a thank-you note.
+  Links like  contact.html?subject=careers  pre-select the "How can we help?" menu.
+- log-in.html: the client log-in, app download buttons and custodian "Log In" links
+  are placeholders (href="#") - add your portal/custodian addresses.
+
+STYLES & FONTS
+--------------
+- css/layout.css  = the original design.
+- css/site.css    = additions and fixes from this clean-up (footer, search, carousels,
+  news list, article pages, contact, client portal, phone layout fixes).
+- Headings use Freight Display Pro from Adobe Fonts (the use.typekit.net link in each
+  page). Body text uses Avenir Next from the /fonts folder.
+  Fixed: a broken local Freight font rule in layout.css was overriding Adobe Fonts and
+  making regular-weight headings show in Times.
+
+BACKUP
+------
+The files as they were before this clean-up are in  _backup_before_cleanup  (next to
+the BLBB folder).
